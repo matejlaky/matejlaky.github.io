@@ -1,18 +1,26 @@
-REDESIGN WEBU – MATEJ LAKATOŠ
+OPRAVENÝ BALÍK WEBU – MATEJ LAKATOŠ
 
-Obsah balíka:
-- index.html, galeria.html, about.html, cennik.html, kontakt.html, thank-you.html
-- site.css, site.js
+Tento balík opravuje chýbajúci site.js, ktorý zabezpečuje:
+- hamburger menu na každej stránke,
+- filtre galérie (Všetko, Koncerty, Plesy, Eventy),
+- zväčšenie fotografií (lightbox),
+- automatický rok v pätičke.
 
-DÔLEŽITÉ:
-1. ZIP rozbaľ.
-2. V GitHube otvor repozitár matejlaky/matejlaky.github.io.
-3. Nahraj VŠETKY uvedené súbory do koreňového priečinka repozitára.
-4. Pri otázke na prepísanie existujúcich súborov potvrď prepísanie.
-5. Pôvodné fotografie (.jpg), CNAME a favicon.ico nemaž a nenahrádzaj. Nový web ich používa tak, ako sú teraz v repozitári.
-6. Po nahratí počkaj 1–5 minút a otvor https://matejlakatos.online
+Doplnil som aj viditeľný odkaz Instagram do hlavnej navigácie na každej stránke
+a opravil kanonické adresy stránok. CSS a JS majú verziu v URL, aby sa obišla
+staršia cache prehliadača.
 
-Zmeny zachovávajú názvy existujúcich fotografií, doménu, Formspree formulár a kontaktné údaje.
-Instagram je zatiaľ prepojený ako profilový odkaz. Automatický živý feed nie je súčasťou balíka, pretože vyžaduje bezpečné napojenie na Meta API a serverové uloženie tokenu; samotný GitHub Pages na bezpečné uloženie tajných údajov nestačí.
+NAHRATIE:
+1. Rozbaľ ZIP.
+2. V GitHube otvor matejlaky/matejlaky.github.io.
+3. Nahraj súbory z priečinka priamo do KOREŇA repozitára.
+4. Potvrď prepísanie existujúcich súborov.
+5. Nahraj všetky súbory z balíka vrátane site.js.
+6. NEMAŽ fotografie, CNAME ani favicon.ico.
+7. Po commite otvor https://matejlakatos.online/index.html a obnov stránku.
 
-Ak sa niektorá fotka nenačíta, skontroluj jej presný názov a veľké/malé písmená v GitHube.
+Instagram:
+Odkaz vedie na profil https://instagram.com/matej_lakatos.
+Automatický živý feed príspevkov nie je v tomto balíku; vyžaduje napojenie
+na Meta API a bezpečné serverové uloženie tokenu. Nezadávaj nikam verejne heslo
+ani prístupový token.
