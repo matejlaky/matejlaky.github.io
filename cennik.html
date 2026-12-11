@@ -1,36 +1,101 @@
 <!doctype html>
-<html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cenník | Matej Lakatoš – Event fotograf Trenčín</title><meta name="description" content="Informácie o cenách fotografických služieb. Individuálna cenová ponuka podľa typu a rozsahu podujatia."><meta name="robots" content="index,follow">
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cenník | Matej Lakatoš – Event fotograf Trenčín</title>
+<meta name="description" content="Orientačný cenník eventového fotografa Mateja Lakatoša v Trenčíne. Rodinné udalosti, birmovky, prijímania, plesy a stužkové.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://matejlakatos.online/cennik.html">
-<meta property="og:title" content="Cenník | Matej Lakatoš – Event fotograf Trenčín"><meta property="og:description" content="Informácie o cenách fotografických služieb. Individuálna cenová ponuka podľa typu a rozsahu podujatia."><meta property="og:type" content="website"><meta property="og:image" content="https://matejlakatos.online/og-image.jpg">
-<link rel="icon" href="favicon.ico"><link rel="stylesheet" href="site.css?v=3"></head><body>
-
+<meta property="og:title" content="Cenník | Matej Lakatoš – Event fotograf Trenčín">
+<meta property="og:description" content="Orientačný cenník fotografovania podujatí v Trenčíne a okolí.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://matejlakatos.online/og-image.jpg">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="site.css?v=3">
+<style>
+.price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:35px 0 42px}
+.price-card{padding:27px;background:var(--panel);border:1px solid var(--line);min-height:175px}
+.price-card small{display:block;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;margin-bottom:16px}
+.price-card h2{font-size:clamp(1.65rem,3vw,2.25rem);margin:0 0 12px}
+.price-card p{margin:0;color:var(--muted);font-size:.92rem}
+.price-details{max-width:850px;margin:0 auto;padding:32px;background:var(--panel);border:1px solid var(--line)}
+.price-details p{max-width:700px}
+@media(max-width:800px){.price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.price-grid{grid-template-columns:1fr}.price-card{min-height:0}}
+</style>
+</head>
+<body>
 <header class="site-header">
  <div class="container nav-wrap">
   <a class="brand" href="index.html" aria-label="Matej Lakatoš – domov">ML<span>.</span></a>
   <button class="menu-toggle" aria-label="Otvoriť menu" aria-expanded="false">☰</button>
   <nav class="nav-links" aria-label="Hlavná navigácia">
-   <a href="index.html" >Domov</a>
-   <a href="galeria.html" >Portfólio</a>
-   <a href="about.html" >O mne</a>
-   <a href="cennik.html" aria-current=page>Cenník</a>
-   <a href="kontakt.html" class="nav-cta" >Kontaktovať</a>
-     <a href="https://instagram.com/matej_lakatos" target="_blank" rel="noopener">Instagram ↗</a>
+   <a href="index.html">Domov</a>
+   <a href="galeria.html">Portfólio</a>
+   <a href="about.html">O mne</a>
+   <a href="cennik.html" aria-current="page">Cenník</a>
+   <a href="kontakt.html" class="nav-cta">Kontaktovať</a>
+   <a href="https://instagram.com/matej_lakatos" target="_blank" rel="noopener">Instagram ↗</a>
   </nav>
  </div>
 </header>
-
-<main><section class="page-hero"><div class="container"><div class="eyebrow">Spolupráca</div><h1>Cenník</h1><p>Každé podujatie je iné. Cenovú ponuku pripravujem podľa rozsahu a dĺžky fotenia.</p></div></section>
-<section class="section" style="padding-top:10px"><div class="container">
- <div class="price-note"><div class="eyebrow">Individuálna cenová ponuka</div><h2>Najprv si ujasnime vašu predstavu.</h2>
- <p>Cena sa odvíja od typu udalosti, dĺžky fotenia, miesta a rozsahu požadovaných fotografií. Po krátkej dohode vám pripravím konkrétnu ponuku bez nejasností.</p>
- <p>Napíšte mi dátum, miesto a približnú dĺžku podujatia. Ozvem sa vám s ďalšími informáciami.</p>
- <a class="btn btn-primary" href="kontakt.html">Vyžiadať cenovú ponuku ↗</a></div>
-</div></section></main>
-
-<footer class="site-footer"><div class="container footer-row">
- <span>© <span data-year></span> Matej Lakatoš · Event fotograf Trenčín</span>
- <div class="footer-social"><a href="https://instagram.com/matej_lakatos" target="_blank" rel="noopener">Instagram ↗</a><a href="mailto:matej.lakatos06@gmail.com">Email ↗</a></div>
-</div></footer>
+<main>
+ <section class="page-hero">
+  <div class="container">
+   <div class="eyebrow">Spolupráca</div>
+   <h1>Cenník</h1>
+   <p>Prehľad orientačných cien fotografovania podujatí. Každú spoluprácu si vopred dohodneme podľa vašich potrieb.</p>
+  </div>
+ </section>
+ <section class="section" style="padding-top:10px">
+  <div class="container">
+   <div class="price-grid">
+    <article class="price-card">
+     <small>Rodinné a menšie udalosti</small>
+     <h2>od 80 €</h2>
+     <p>Oslavy, rodinné stretnutia a menšie spoločenské udalosti.</p>
+    </article>
+    <article class="price-card">
+     <small>Birmovky a prvé sväté prijímania</small>
+     <h2>od 10 € / osoba</h2>
+     <p>Cena sa odvíja od počtu fotografovaných osôb a dohody.</p>
+    </article>
+    <article class="price-card">
+     <small>Plesy</small>
+     <h2>od 200 €</h2>
+     <p>Fotografovanie spoločenského večera a jeho atmosféry.</p>
+    </article>
+    <article class="price-card">
+     <small>Stužkové</small>
+     <h2>od 400 €</h2>
+     <p>Fotografovanie slávnostného večera a dôležitých momentov.</p>
+    </article>
+    <article class="price-card">
+     <small>Ostatné podujatia</small>
+     <h2>Individuálne</h2>
+     <p>Koncerty, svadby a ďalšie spoločenské či kultúrne udalosti.</p>
+    </article>
+   </div>
+   <div class="price-details">
+    <div class="eyebrow">Konkrétna cenová ponuka</div>
+    <h2>Dohodnime si podrobnosti.</h2>
+    <p>Uvedené ceny sú orientačné a predstavujú základnú cenu spolupráce. Konečná cena závisí najmä od typu podujatia, jeho dĺžky, miesta a rozsahu fotografovania.</p>
+    <p>Pri nezáväznom dopyte mi napíšte dátum, miesto a typ udalosti. Pripravím vám konkrétnu ponuku.</p>
+    <a class="btn btn-primary" href="kontakt.html">Vyžiadať cenovú ponuku ↗</a>
+   </div>
+  </div>
+ </section>
+</main>
+<footer class="site-footer">
+ <div class="container footer-row">
+  <span>© <span data-year></span> Matej Lakatoš · Event fotograf Trenčín</span>
+  <div class="footer-social">
+   <a href="https://instagram.com/matej_lakatos" target="_blank" rel="noopener">Instagram ↗</a>
+   <a href="mailto:matej.lakatos06@gmail.com">Email ↗</a>
+  </div>
+ </div>
+</footer>
 <script src="site.js?v=3"></script>
-</body></html>
+</body>
+</html>
