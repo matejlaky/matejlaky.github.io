@@ -125,4 +125,5 @@ p{color:var(--muted)}
  .stage .actions .btn{flex:1;padding:12px 8px}
  .stage>.genres{width:100%;padding:0 16px 14px;row-gap:10px}
  .stage .genre{padding-top:8px}
+ .slide[data-genre=priroda] img{transform:translateY(-17%)}
 }
