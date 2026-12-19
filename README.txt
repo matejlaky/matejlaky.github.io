@@ -17,7 +17,7 @@ NAHRATIE:
 4. Potvrď prepísanie existujúcich súborov.
 5. Nahraj všetky súbory z balíka vrátane site.js.
 6. NEMAŽ fotografie, CNAME ani favicon.ico.
-7. Po commite otvor https://matejlakatos.online/index.html a obnov stránku.
+7. Po commite otvor https://matejlakatos.com/index.html a obnov stránku.
 
 Instagram:
 Odkaz vedie na profil https://instagram.com/matej_lakatos.

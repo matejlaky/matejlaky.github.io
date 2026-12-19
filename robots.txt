@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://matejlakatos.online/sitemap.xml
+Sitemap: https://matejlakatos.com/sitemap.xml
