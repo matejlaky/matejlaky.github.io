@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Galéria | Matej Lakatoš</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+  html, body { margin: 0; height: 100%; background: #111110; }
+  iframe { border: 0; width: 100%; height: 100%; height: 100dvh; display: block; }
+</style>
+</head>
+<body>
+<iframe id="app" title="Galéria fotiek" allow="clipboard-write"></iframe>
+<script>
+  var APP = 'https://script.google.com/macros/s/AKfycbzuTgxvJuPTORjah1bJ5Qod0ISxHeM5aZoIZ469T5n9ru2fRY-ES-d6nLckmtwsQKl_LQ/exec';
+  var g = new URLSearchParams(location.search).get('g');
+  document.getElementById('app').src = APP + (g ? '?g=' + encodeURIComponent(g) : '');
+</script>
+</body>
+</html>
